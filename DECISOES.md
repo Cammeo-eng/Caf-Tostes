@@ -220,3 +220,6 @@ Formato: data · assunto · decisão · quem decidiu.
 
 ## 26/11 — Opções com frango e tomate reativadas
 - A pedido do Fabrício, `itensPausados` voltou a ficar vazio: os 10 itens e a faixa "O pedido favorito" voltaram.
+
+## 01/12 — Croissant de creme de avelã e morangos pausado
+- A pedido do Fabrício, `croissants-creme-de-avela-e-morangos` entrou em `CONFIG.itensPausados`. Nada foi apagado; para voltar, esvaziar a lista e subir o `?v=`. Outros itens com morango (toast, waffle mineiro, matcha, chá, smoothie) seguem como estavam.
