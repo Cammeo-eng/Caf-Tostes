@@ -7,6 +7,14 @@
 window.I18N = window.I18N || {};
 window.I18N.pt = {
   "ui": {
+    "natalSelo": "Só em dezembro",
+    "natalTitulo": "Combo de Natal",
+    "natalTexto": "Cappuccino de biscoito de gengibre + bauru no pão francês.",
+    "natalBotao": "Ver o combo",
+    "natalFala": "Ho ho ho! Esse é o meu combo preferido do ano.",
+    "natalAria": "Combo de Natal: ver detalhes",
+    "natalMascoteAlt": "Seu Lukinha, o mascote da TOSTES café, de gorro de Natal",
+    "natalTag": "Só em dezembro",
     "idioma": "Idioma",
     "abertoAgora": "Aberto agora",
     "fechadoAbre": "Fechado · abre {dia} às {hora}",

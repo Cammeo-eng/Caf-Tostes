@@ -43,3 +43,4 @@ Siga a skill tostes-sem-pontas-soltas e consulte PROMPT.md, cardapio-dados.md e 
 - **Não fazer:** imagem quebrada (usar placeholder), `fetch`, `Math.random()` no sorteio, texto exagerado, botões menores que 44 px, animações sem respeitar `prefers-reduced-motion`.
 - Registrar decisões em `DECISOES.md`.
 - **Sempre que terminar qualquer alteração, abrir a visualização do site em tamanho de celular para o Fabrício conferir.**
+- **Natal (09/12):** `CONFIG.natal.ativo` liga o destaque `#natal` (entre a faixa que corre e os combos do dia), a aba "Combo de Natal" (categoria `natal`, `natal: true`, primeira das bebidas), as luzinhas sob o topo, o azevinho nos divisores e a faixa `natal.marquee`. Com `false`, tudo some e o `natal-combo` sai do cardápio. Itens com `quizElegivel: false` nunca entram no quiz. Ver DECISOES.md.

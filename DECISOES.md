@@ -226,3 +226,13 @@ Formato: data · assunto · decisão · quem decidiu.
 
 ## 09/12 — Croissant de creme de avelã e morangos reativado
 - A pedido do Fabrício, `itensPausados` voltou a ficar vazio. Os demais itens com morango nunca saíram.
+
+## 09/12 — Combo de Natal e clima de Natal no cardápio
+- Pedido: colocar o Combo de Natal no cardápio com ênfase e deixar o site com referências de Natal.
+- `CONFIG.natal` (`ativo`, `item`, `foto`, `mascote`, `marquee`) liga tudo de uma vez. Com `ativo: false`, a categoria `natal` (marcada com `natal: true` em `CATEGORIAS`) e o item `natal-combo` saem do cardápio como uma categoria pausada; o destaque, as luzinhas, o raminho e a faixa de Natal somem. Nada é apagado.
+- Item `natal-combo` (dados do Fabrício): Cappuccino de Biscoito de Gengibre (canela, gengibre, pimenta-da-jamaica, noz-moscada, cravo-da-índia, cardamomo + baunilha) + Bauru no pão francês (pão francês, queijo, requeijão, presunto, tempero verde, tomate em rodelas fininhas). M R$ 26,00 e G R$ 28,00 (o tamanho é o do cappuccino). `ml: null` porque o volume não foi informado. Fora da Promoção do dia (`promocaoElegivel: false`) e do quiz (campo novo `quizElegivel: false`). `selo: "natal"` vira a etiqueta "Só em dezembro".
+- Ênfase: a categoria `natal` é a primeira de `CATEGORIAS`, então a aba "✦ Combo de Natal" abre por padrão nas bebidas enquanto o Natal estiver ativo. Destaque `#natal` (card verde-musgo com luzinhas, neve, foto do combo, Seu Lukinha de gorro e a fala dele) entra entre a faixa que corre e os combos do dia: exceção combinada à ordem da página, só durante o Natal. Musgo entre dois vinhos mantém a regra de vizinhos com fundos diferentes.
+- Referências de Natal (só cores da paleta): faixa que corre com "Feliz Natal ✦ Combo de Natal só em dezembro" (`natal.marquee`, traduzida), fileira de luzinhas pendurada sob o topo (`body.natal #topo::after`, exceção ao "topo liso" durante o Natal), raminho de azevinho no lugar da estrelinha dos divisores.
+- Fotos: `assets/fotos/natal-combo.jpg` (cappuccino + bauru, fotos enviadas pelo Fabrício) e `assets/fotos/seu-lukinha-natal.webp` (mascote de gorro). O mascote é ilustração em bitmap, por isso fica em `fotos/` e não conta no limite das gravuras SVG.
+- Textos novos nos três idiomas: `ui.natalSelo`, `natalTitulo`, `natalTexto`, `natalBotao`, `natalFala`, `natalAria`, `natalMascoteAlt`, `natalTag`, `config.natal.marquee`, `categorias.natal`, `itens.natal-combo`.
+- Para desligar em janeiro: `CONFIG.natal.ativo = false` e subir o `?v=`.

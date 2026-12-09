@@ -41,6 +41,17 @@ const CONFIG = {
 
   marquee: "café no milímetro ✦ grãos 84+ ✦ feito na hora ✦ Fazenda Rio Grande ✦",
 
+  // Natal: ativo=true liga o destaque do Combo de Natal (antes dos combos do dia), a aba "Combo de Natal"
+  // (primeira das bebidas), a faixa de luzinhas no topo, o raminho nos divisores e a faixa que corre de Natal.
+  // ativo=false: tudo isso some e o item "natal-combo" sai do cardápio (nada é apagado).
+  natal: {
+    ativo: true,
+    item: "natal-combo",
+    foto: "assets/fotos/natal-combo.jpg",
+    mascote: "assets/fotos/seu-lukinha-natal.webp",
+    marquee: "Feliz Natal ✦ Combo de Natal só em dezembro ✦ café no milímetro ✦ grãos 84+ ✦ feito na hora ✦"
+  },
+
   fidelidade: {
     gancho: "Você sabia?",
     titulo: "Seu próximo café pode ser por nossa conta.",
@@ -59,7 +70,7 @@ const CONFIG = {
 
   // Sticker usado no lugar da foto quando o item ainda não tem foto
   stickerCategoria: {
-    "espressos": "tamper", "espressos-com-leite": "xicara-latte", "coados": "filtro-papel",
+    "natal": "xicaras", "espressos": "tamper", "espressos-com-leite": "xicara-latte", "coados": "filtro-papel",
     "docinhos": "xicaras", "autorais": "leiteira", "chocolate-quente": "xicaras",
     "gelados": "copo-latte", "matcha": "copo-latte", "chai": "xicara-latte", "drinks": "copo-viagem-2",
     "croissants-salgados": "croissant", "croissants-doces": "croissant-2",

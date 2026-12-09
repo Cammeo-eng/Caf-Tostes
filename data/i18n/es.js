@@ -23,6 +23,14 @@
 window.I18N = window.I18N || {};
 window.I18N.es = {
   "ui": {
+    "natalSelo": "Solo en diciembre",
+    "natalTitulo": "Combo de Navidad",
+    "natalTexto": "Cappuccino de galleta de jengibre + bauru en pan francés.",
+    "natalBotao": "Ver el combo",
+    "natalFala": "¡Jo jo jo! Este es mi combo favorito del año.",
+    "natalAria": "Combo de Navidad: ver detalles",
+    "natalMascoteAlt": "Seu Lukinha, la mascota de TOSTES café, con gorro de Navidad",
+    "natalTag": "Solo en diciembre",
     "idioma": "Idioma",
     "abertoAgora": "Abierto ahora",
     "fechadoAbre": "Cerrado · abre {dia} a las {hora}",
@@ -172,6 +180,7 @@ window.I18N.es = {
     "daGelados": "Del menú de cafés helados"
   },
   "config": {
+    "natal.marquee": "Feliz Navidad ✦ Combo de Navidad solo en diciembre ✦ café al milímetro ✦ granos 84+ ✦ hecho al momento ✦",
     "marquee": "café al milímetro ✦ granos 84+ ✦ hecho al momento ✦ Fazenda Rio Grande ✦",
     "fidelidade.gancho": "¿Sabías que…?",
     "fidelidade.titulo": "Tu próximo café puede ir por nuestra cuenta.",
@@ -191,6 +200,11 @@ window.I18N.es = {
     "Único": "Único"
   },
   "categorias": {
+    "natal": {
+      "nome": "Combo de Navidad",
+      "nota": "Solo en diciembre.",
+      "sobre": "El combo de Navidad de la casa: cappuccino de galleta de jengibre con vainilla y bauru en pan francés. Está en el menú solo en diciembre."
+    },
     "espressos": {
       "nome": "Espressos",
       "nota": "Sin leche. Se sirven en taza.",
@@ -392,6 +406,12 @@ window.I18N.es = {
     }
   },
   "itens": {
+    "natal-combo": {
+      "nome": "Cappuccino de Galleta de Jengibre + Bauru",
+      "nomeCompleto": "Combo de Navidad — Cappuccino de Galleta de Jengibre + Bauru",
+      "descricaoCurta": "Cappuccino de galleta de jengibre + bauru en pan francés.",
+      "ingredientes": ["Cappuccino: canela, jengibre, pimienta de Jamaica, nuez moscada, clavo de olor, cardamomo y vainilla", "Bauru: pan francés, queso, requeijão (queso crema untable), jamón, hierbas frescas y tomate en rodajas finas"]
+    },
     "espresso": {
       "nome": "Espresso",
       "descricaoCurta": "Café puro e intenso, extraído al momento.",

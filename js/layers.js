@@ -54,6 +54,7 @@ T.L = (function () {
       const total = T.r2(un * S.qtd);
       const tag = [], tx = T.itemTxt(it);
       if (it.selo === "favorito") tag.push(`<span class="tag tag-fav">${E(T.t("favoritoCasa"))}</span>`);
+      if (it.selo === "natal") tag.push(`<span class="tag tag-natal">${E(T.t("natalTag"))}</span>`);
       if (it.serve) tag.push(`<span class="tag">${E(T.t("serveCurto", { n: it.serve }))}</span>`);
       let h = "";
       h += tag.length ? `<p class="tags">${tag.join("")}</p>` : "";
@@ -301,7 +302,7 @@ T.L = (function () {
     // Motor: filtros nunca são removidos; pontua por resposta; desempata; evita 3 itens da mesma categoria.
     calcula(resp) {                                   // resp: lista de índices de resposta, um por pergunta
       const escolhidas = QUIZ_PERGUNTAS.map((p, i) => p.respostas[resp[i]]);
-      let cands = MENU.filter((i) => i.grupo === "bebidas" && i.pedido !== false && i.tamanhos.length);
+      let cands = MENU.filter((i) => i.grupo === "bebidas" && i.pedido !== false && i.tamanhos.length && i.quizElegivel !== false);
       escolhidas.forEach((r) => {
         const f = r.filtro; if (!f) return;
         cands = cands.filter((it) => (f.exigir || []).every((t) => it.etiquetas.includes(t)) && !(f.excluir || []).some((t) => it.etiquetas.includes(t)));
