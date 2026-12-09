@@ -236,3 +236,11 @@ Formato: data · assunto · decisão · quem decidiu.
 - Fotos: `assets/fotos/natal-combo.jpg` (cappuccino + bauru, fotos enviadas pelo Fabrício) e `assets/fotos/seu-lukinha-natal.webp` (mascote de gorro). O mascote é ilustração em bitmap, por isso fica em `fotos/` e não conta no limite das gravuras SVG.
 - Textos novos nos três idiomas: `ui.natalSelo`, `natalTitulo`, `natalTexto`, `natalBotao`, `natalFala`, `natalAria`, `natalMascoteAlt`, `natalTag`, `config.natal.marquee`, `categorias.natal`, `itens.natal-combo`.
 - Para desligar em janeiro: `CONFIG.natal.ativo = false` e subir o `?v=`.
+
+## 09/12 — Mais enfeites de Natal (pedido do Fabrício)
+- Pedido: folhinhas verdes caindo delicadas, luzinhas, festão, presentinhos e cores mais natalinas (vermelho e verde).
+- **Exceção de temporada à paleta**, só com `CONFIG.natal.ativo`: `--natal-vermelho #A4202A`, `--natal-verde #24573A` (e tons), dourado `#E9B949` só nas luzinhas. Texto creme sobre esse verde e esse vermelho passa AA. Ao desligar o Natal, tudo volta à paleta normal.
+- Festão (`assets/ilustracoes/natal-festao.svg`, 3 KB) pendurado sob o topo, com lacinhos vermelhos e luzinhas que piscam (`#natal-festao`, criado em `T.v.natalDeco`; posições calculadas pela largura do topo).
+- Folhinhas de azevinho (`natal-folha.svg`) e bagas vermelhas caindo devagar (`#natal-cai`, 10 peças, posições fixas, opacidade .65, `pointer-events: none`). Some com `prefers-reduced-motion`, assim como o piscar das luzes. Exceção combinada à regra de "nada sobre texto": as peças são pequenas, passam rápido e não bloqueiam toque.
+- Presentinhos (`natal-presentes.svg`) no balão do Seu Lukinha; sticker `stickers/presente.svg` para a categoria `natal`.
+- Card do Combo de Natal em verde natalino, selo e etiqueta em vermelho, faixa que corre vermelha, aba "Combo de Natal" vermelha com ✦ dourado, azevinho dos divisores em verde e vermelho natalinos.

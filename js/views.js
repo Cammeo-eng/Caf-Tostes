@@ -110,6 +110,7 @@ T.acts["combo-add"] = (el) => {
 T.v.natal = () => {
   const sec = $("#natal"), n = CONFIG.natal, it = T.natalAtivo && n && T.item(n.item);
   document.body.classList.toggle("natal", !!T.natalAtivo);
+  T.v.natalDeco();
   if (!it) { sec.hidden = true; sec.innerHTML = ""; return; }
   sec.hidden = false;
   sec.setAttribute("aria-label", T.t("natalTitulo"));
@@ -135,8 +136,37 @@ T.v.natal = () => {
         <button type="button" class="btn btn-creme natal-btn" data-act="open-item" data-id="${E(it.id)}" aria-label="${E(T.t("natalAria"))}">${E(T.t("natalBotao"))}</button>
       </div>
       <p class="natal-fala">${E(T.t("natalFala"))}</p>
+      <img class="natal-presentes" src="assets/ilustracoes/natal-presentes.svg" alt="" width="84" height="56" aria-hidden="true">
     </div>`;
 };
+
+/* Enfeites de Natal: festão com luzinhas pendurado sob o topo e folhinhas caindo (posições fixas, sem Math.random) */
+T.v.natalDeco = () => {
+  const topo = $("#topo");
+  let f = $("#natal-festao"), cai = $("#natal-cai");
+  if (!T.natalAtivo) { if (f) f.remove(); if (cai) cai.remove(); return; }
+  if (!f) { f = document.createElement("div"); f.id = "natal-festao"; f.className = "natal-festao"; f.setAttribute("aria-hidden", "true"); topo.appendChild(f); }
+  const w = topo.clientWidth || 390, cores = ["ouro", "vermelho", "creme", "verde"];
+  let luzes = "", k = 0;
+  for (let t = 0; t * 120 < w; t++) {
+    [16, 44, 76, 104].forEach((x) => {
+      const y = 5 + 15 * Math.sin(Math.PI * x / 120) + 3;
+      luzes += `<i class="luz ${cores[k % 4]}" style="left:${t * 120 + x}px;top:${y.toFixed(1)}px;animation-delay:-${((k * 0.37) % 2.4).toFixed(2)}s"></i>`;
+      k++;
+    });
+  }
+  f.innerHTML = luzes;
+  if (!cai) {
+    // [posição %, tamanho px, atraso s, duração s, tipo]
+    const lista = [[4,20,0,13,"f"],[13,10,6,15,"b"],[22,17,3,12,"f"],[33,15,9,16,"f"],[44,11,1.5,14,"b"],[55,18,7.5,13,"f"],[64,21,4,15,"f"],[73,10,10,12,"b"],[82,16,2.5,16,"f"],[92,19,8,14,"f"]];
+    cai = document.createElement("div");
+    cai.id = "natal-cai"; cai.className = "natal-cai"; cai.setAttribute("aria-hidden", "true");
+    cai.innerHTML = lista.map(([x, t, d, dur, tipo], i) => `<i class="${tipo === "b" ? "baga" : "folha"}${i % 2 ? " esq" : ""}" style="left:${x}%;width:${t}px;height:${t}px;animation-delay:-${d}s;animation-duration:${dur}s"></i>`).join("");
+    document.body.appendChild(cai);
+  }
+};
+let _natalW = 0;
+window.addEventListener("resize", () => { const w = ($("#topo") || {}).clientWidth; if (T.natalAtivo && w && w !== _natalW) { _natalW = w; T.v.natalDeco(); } });
 
 /* ---------- destaque dos cafés gelados (site separado) ---------- */
 T.v.gelados = () => {

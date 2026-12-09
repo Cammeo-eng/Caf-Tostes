@@ -826,27 +826,29 @@ span.tex { content: none; }
 .chapeu-foto .foto-img, .chapeu-foto .ph { position: absolute; inset: 0; width: 100%; height: 100%; }
 .chapeu-foto { aspect-ratio: auto; height: 0; padding-bottom: 125%; }
 
-/* ===== Natal (CONFIG.natal.ativo → body.natal) ===== */
+/* ===== Natal (CONFIG.natal.ativo → body.natal) =====
+   Exceção de temporada à paleta: vermelho e verde de Natal (+ dourado só nas luzinhas), só enquanto o Natal estiver ativo. */
+:root { --natal-vermelho: #A4202A; --natal-vermelho-esc: #7E171E; --natal-verde: #24573A; --natal-verde-esc: #1A3F27; --natal-verde-vivo: #2F6B3A; --natal-ouro: #E9B949; }
 /* destaque do Combo de Natal: card verde-musgo com luzinhas e neve, entre a faixa que corre (vinho) e os combos do dia (vinho) */
 .natal { padding: 18px 16px 0; }
 .natal-card {
   position: relative; display: grid; grid-template-columns: minmax(0, 1fr) 132px; column-gap: 10px; align-items: center;
   padding: 40px 14px 16px 20px; border-radius: var(--raio); color: var(--creme); isolation: isolate; overflow: hidden;
   background:
-    radial-gradient(80% 90% at 85% 40%, color-mix(in srgb, var(--creme) 12%, transparent) 0%, transparent 60%),
-    linear-gradient(165deg, color-mix(in srgb, var(--musgo) 86%, var(--terra)) 0%, var(--musgo) 70%);
-  box-shadow: 0 12px 28px color-mix(in srgb, var(--musgo) 32%, transparent);
+    radial-gradient(80% 90% at 85% 40%, color-mix(in srgb, var(--creme) 14%, transparent) 0%, transparent 60%),
+    linear-gradient(165deg, var(--natal-verde-vivo) 0%, var(--natal-verde) 55%, var(--natal-verde-esc) 100%);
+  box-shadow: 0 12px 28px color-mix(in srgb, var(--natal-verde) 35%, transparent);
 }
 .natal-luzes {
   position: absolute; left: 0; right: 0; top: 0; height: 30px; pointer-events: none; z-index: 1;
-  background: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 120 30'%3E%3Cpath d='M0 4 Q30 22 60 4 T120 4' fill='none' stroke='%23F4EBDD' stroke-opacity='.45' stroke-width='1.2'/%3E%3Cg%3E%3Crect x='13.5' y='10' width='5' height='4' rx='1' fill='%23F4EBDD' fill-opacity='.7'/%3E%3Cellipse cx='16' cy='19' rx='4' ry='6' fill='%23F4EBDD'/%3E%3Crect x='41.5' y='14' width='5' height='4' rx='1' fill='%23F4EBDD' fill-opacity='.7'/%3E%3Cellipse cx='44' cy='23' rx='4' ry='6' fill='%236E1E23' stroke='%23F4EBDD' stroke-opacity='.5'/%3E%3Crect x='73.5' y='14' width='5' height='4' rx='1' fill='%23F4EBDD' fill-opacity='.7'/%3E%3Cellipse cx='76' cy='23' rx='4' ry='6' fill='%23DCDDC8'/%3E%3Crect x='101.5' y='10' width='5' height='4' rx='1' fill='%23F4EBDD' fill-opacity='.7'/%3E%3Cellipse cx='104' cy='19' rx='4' ry='6' fill='%236E1E23' stroke='%23F4EBDD' stroke-opacity='.5'/%3E%3C/g%3E%3C/svg%3E") left top / 120px 30px repeat-x;
+  background: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 120 30'%3E%3Cpath d='M0 4 Q30 22 60 4 T120 4' fill='none' stroke='%23F4EBDD' stroke-opacity='.45' stroke-width='1.2'/%3E%3Cg%3E%3Crect x='13.5' y='10' width='5' height='4' rx='1' fill='%23F4EBDD' fill-opacity='.7'/%3E%3Cellipse cx='16' cy='19' rx='4' ry='6' fill='%23E9B949'/%3E%3Crect x='41.5' y='14' width='5' height='4' rx='1' fill='%23F4EBDD' fill-opacity='.7'/%3E%3Cellipse cx='44' cy='23' rx='4' ry='6' fill='%23D23A3A'/%3E%3Crect x='73.5' y='14' width='5' height='4' rx='1' fill='%23F4EBDD' fill-opacity='.7'/%3E%3Cellipse cx='76' cy='23' rx='4' ry='6' fill='%235FB36A'/%3E%3Crect x='101.5' y='10' width='5' height='4' rx='1' fill='%23F4EBDD' fill-opacity='.7'/%3E%3Cellipse cx='104' cy='19' rx='4' ry='6' fill='%23D23A3A'/%3E%3C/g%3E%3C/svg%3E") left top / 120px 30px repeat-x;
 }
 .natal-neve { position: absolute; inset: 0; overflow: hidden; pointer-events: none; z-index: -1; }
 .natal-neve i { position: absolute; top: -8px; border-radius: 50%; background: var(--creme); opacity: .5; animation: gel-cai 8s linear infinite; }
 .natal-txt { display: grid; justify-items: start; gap: 6px; min-width: 0; position: relative; z-index: 2; }
 .natal-selo {
   display: inline-flex; align-items: center; gap: 6px; padding: 4px 10px; border-radius: 99px;
-  background: var(--vinho); border: 1px solid color-mix(in srgb, var(--creme) 35%, transparent);
+  background: var(--natal-vermelho); border: 1px solid color-mix(in srgb, var(--creme) 35%, transparent);
   font-size: 10.5px; font-weight: 700; letter-spacing: .1em; text-transform: uppercase; white-space: nowrap;
 }
 .natal-titulo { margin: 2px 0 0; font: 400 clamp(30px, 8.6vw, 38px)/1 var(--f-titulo); }
@@ -865,18 +867,61 @@ span.tex { content: none; }
 .natal-mascote { position: absolute; left: -10px; bottom: -6px; width: 82px; height: auto; transform: rotate(-5deg); filter: drop-shadow(0 6px 6px rgba(0, 0, 0, .25)); }
 .natal-fala {
   grid-column: 1 / -1; position: relative; z-index: 2; margin: 14px 0 0; padding: 10px 14px; border-radius: 16px;
-  background: var(--creme); color: var(--vinho); font-size: 14px; font-weight: 600; line-height: 1.35;
+  background: var(--creme); color: var(--natal-vermelho-esc); font-size: 14px; font-weight: 600; line-height: 1.35; padding-right: 84px;
 }
 .natal-fala::before { content: ""; position: absolute; right: 92px; top: -8px; width: 16px; height: 16px; background: var(--creme); transform: rotate(45deg); border-radius: 3px; }
-.tag-natal { background: var(--vinho); color: var(--creme); }
+.tag-natal { background: var(--natal-vermelho); color: var(--creme); }
+.natal-presentes { position: absolute; right: 12px; bottom: 14px; z-index: 3; width: 72px; height: auto; filter: drop-shadow(0 4px 4px rgba(0, 0, 0, .25)); }
+.natal-btn { color: var(--natal-vermelho); }
+/* bolinhas de luz do card piscam */
+.natal-luzes { animation: natal-brilho 2.4s ease-in-out infinite; }
+@keyframes natal-brilho { 50% { filter: brightness(1.35) drop-shadow(0 0 3px rgba(233, 185, 73, .6)); } }
 
-/* luzinhas penduradas logo abaixo do topo */
-body.natal #topo::after {
-  content: ""; position: absolute; left: 0; right: 0; bottom: -15px; height: 16px; pointer-events: none;
-  background: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 96 16'%3E%3Cpath d='M0 1 Q24 9 48 1 T96 1' fill='none' stroke='%234A3222' stroke-opacity='.35' stroke-width='1'/%3E%3Crect x='10' y='4' width='4' height='3' rx='1' fill='%234A3222' fill-opacity='.5'/%3E%3Cellipse cx='12' cy='10.5' rx='3' ry='4.5' fill='%236E1E23'/%3E%3Crect x='34' y='6' width='4' height='3' rx='1' fill='%234A3222' fill-opacity='.5'/%3E%3Cellipse cx='36' cy='12' rx='3' ry='3.8' fill='%233F4A2B'/%3E%3Crect x='58' y='6' width='4' height='3' rx='1' fill='%234A3222' fill-opacity='.5'/%3E%3Cellipse cx='60' cy='12' rx='3' ry='3.8' fill='%236E1E23'/%3E%3Crect x='82' y='4' width='4' height='3' rx='1' fill='%234A3222' fill-opacity='.5'/%3E%3Cellipse cx='84' cy='10.5' rx='3' ry='4.5' fill='%233F4A2B'/%3E%3C/svg%3E") left top / 96px 16px repeat-x;
+/* festão com luzinhas pendurado sob o topo */
+.natal-festao {
+  position: absolute; left: 0; right: 0; top: 100%; height: 34px; pointer-events: none; overflow: hidden;
+  background: url("../assets/ilustracoes/natal-festao.svg") left top / 120px 34px repeat-x;
+  filter: drop-shadow(0 3px 3px rgba(26, 63, 39, .25));
 }
+.natal-festao .luz { position: absolute; width: 6px; height: 9px; margin-left: -3px; border-radius: 50% 50% 45% 45%; animation: natal-pisca 2.4s ease-in-out infinite; }
+.natal-festao .luz::before { content: ""; position: absolute; left: 1px; top: -2px; width: 4px; height: 3px; border-radius: 1px; background: var(--natal-verde-esc); }
+.luz.ouro { background: var(--natal-ouro); --brilho: rgba(233, 185, 73, .9); }
+.luz.vermelho { background: #D23A3A; --brilho: rgba(210, 58, 58, .85); }
+.luz.creme { background: #FFF6E0; --brilho: rgba(255, 246, 224, .95); }
+.luz.verde { background: #5FB36A; --brilho: rgba(95, 179, 106, .85); }
+@keyframes natal-pisca { 0%, 100% { opacity: .55; box-shadow: none; } 50% { opacity: 1; box-shadow: 0 0 6px 2px var(--brilho); } }
+
+/* folhinhas de azevinho e bagas caindo devagar */
+.natal-cai { position: fixed; inset: 0; pointer-events: none; z-index: 8; overflow: hidden; width: min(100%, var(--coluna)); margin: 0 auto; }
+.natal-cai i { position: absolute; top: -24px; opacity: .65; animation: natal-cai 14s linear infinite; }
+.natal-cai .folha { background: url("../assets/ilustracoes/natal-folha.svg") center / contain no-repeat; }
+.natal-cai .baga { border-radius: 50%; background: radial-gradient(circle at 35% 35%, #E2575A 0 25%, var(--natal-vermelho) 60%); }
+@keyframes natal-cai {
+  0% { transform: translate3d(0, 0, 0) rotate(0deg); }
+  25% { transform: translate3d(18px, 25vh, 0) rotate(70deg); }
+  50% { transform: translate3d(-10px, 52vh, 0) rotate(150deg); }
+  75% { transform: translate3d(16px, 78vh, 0) rotate(230deg); }
+  100% { transform: translate3d(-6px, 108vh, 0) rotate(320deg); }
+}
+.natal-cai i.esq { animation-name: natal-cai-esq; }
+@keyframes natal-cai-esq {
+  0% { transform: translate3d(0, 0, 0) rotate(0deg); }
+  25% { transform: translate3d(-16px, 25vh, 0) rotate(-60deg); }
+  50% { transform: translate3d(12px, 52vh, 0) rotate(-140deg); }
+  75% { transform: translate3d(-14px, 78vh, 0) rotate(-220deg); }
+  100% { transform: translate3d(6px, 108vh, 0) rotate(-300deg); }
+}
+
+/* faixa que corre e aba do Natal em vermelho natalino */
+body.natal .marquee { background: var(--natal-vermelho); }
+body.natal .tab[data-cat="natal"] { border-color: var(--natal-vermelho); color: var(--natal-vermelho); }
+body.natal .tab[data-cat="natal"][aria-selected="true"] { background: var(--natal-vermelho); color: var(--creme); }
+body.natal .tab[data-cat="natal"] .tab-sazonal { color: var(--natal-verde-vivo); }
+body.natal .tab[data-cat="natal"][aria-selected="true"] .tab-sazonal { color: var(--natal-ouro); }
+
+
 /* divisores: raminho de azevinho no lugar da estrelinha */
-body.natal .divisor { height: 26px; background: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 300 26' fill='none' stroke='%234A3222' stroke-opacity='.45' stroke-width='1.3' stroke-linecap='round'%3E%3Cpath d='M2 14c14-7 28 6 44 0s30-6 46 0 28 5 40-1'/%3E%3Cpath d='M298 14c-14-7-28 6-44 0s-30-6-46 0-28 5-40-1'/%3E%3Cpath d='M150 13c-4-7-12-9-18-6 3 1 3 4 1 5 3 1 4 4 2 5 6 2 12 0 15-4z' fill='%233F4A2B' stroke='none'/%3E%3Cpath d='M150 13c4-7 12-9 18-6-3 1-3 4-1 5-3 1-4 4-2 5-6 2-12 0-15-4z' fill='%233F4A2B' stroke='none'/%3E%3Ccircle cx='146' cy='16' r='3.4' fill='%236E1E23' stroke='none'/%3E%3Ccircle cx='153' cy='17' r='3.4' fill='%236E1E23' stroke='none'/%3E%3Ccircle cx='150' cy='11' r='3.2' fill='%236E1E23' stroke='none'/%3E%3C/svg%3E") center / 100% 100% no-repeat; }
+body.natal .divisor { height: 26px; background: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 300 26' fill='none' stroke='%234A3222' stroke-opacity='.45' stroke-width='1.3' stroke-linecap='round'%3E%3Cpath d='M2 14c14-7 28 6 44 0s30-6 46 0 28 5 40-1'/%3E%3Cpath d='M298 14c-14-7-28 6-44 0s-30-6-46 0-28 5-40-1'/%3E%3Cpath d='M150 13c-4-7-12-9-18-6 3 1 3 4 1 5 3 1 4 4 2 5 6 2 12 0 15-4z' fill='%232F6B3A' stroke='none'/%3E%3Cpath d='M150 13c4-7 12-9 18-6-3 1-3 4-1 5-3 1-4 4-2 5-6 2-12 0-15-4z' fill='%232F6B3A' stroke='none'/%3E%3Ccircle cx='146' cy='16' r='3.4' fill='%23A4202A' stroke='none'/%3E%3Ccircle cx='153' cy='17' r='3.4' fill='%23A4202A' stroke='none'/%3E%3Ccircle cx='150' cy='11' r='3.2' fill='%23A4202A' stroke='none'/%3E%3C/svg%3E") center / 100% 100% no-repeat; }
 @media (max-width: 360px) {
   .natal-card { grid-template-columns: minmax(0, 1fr) 108px; }
   .natal-arte { width: 108px; height: 150px; }
@@ -884,4 +929,4 @@ body.natal .divisor { height: 26px; background: url("data:image/svg+xml,%3Csvg x
   .natal-mascote { width: 70px; }
   .natal-fala::before { right: 76px; }
 }
-@media (prefers-reduced-motion: reduce) { .natal-neve i { animation: none; opacity: .35; top: 30%; } }
+@media (prefers-reduced-motion: reduce) { .natal-neve i { animation: none; opacity: .35; top: 30%; } .natal-cai { display: none; } .natal-festao .luz, .natal-luzes { animation: none; opacity: 1; } }
