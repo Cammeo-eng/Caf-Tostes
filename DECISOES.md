@@ -223,3 +223,6 @@ Formato: data · assunto · decisão · quem decidiu.
 
 ## 01/12 — Croissant de creme de avelã e morangos pausado
 - A pedido do Fabrício, `croissants-creme-de-avela-e-morangos` entrou em `CONFIG.itensPausados`. Nada foi apagado; para voltar, esvaziar a lista e subir o `?v=`. Outros itens com morango (toast, waffle mineiro, matcha, chá, smoothie) seguem como estavam.
+
+## 09/12 — Croissant de creme de avelã e morangos reativado
+- A pedido do Fabrício, `itensPausados` voltou a ficar vazio. Os demais itens com morango nunca saíram.
