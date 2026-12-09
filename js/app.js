@@ -10,6 +10,7 @@
     T.v.idiomas();
     T.v.favorito();
     T.v.favoritoFoto();
+    T.v.natal();
     T.v.promo();
     T.v.temporada();
     T.v.gelados();
@@ -27,6 +28,7 @@
   T.v.idiomas();
   T.v.favorito();
   T.v.favoritoFoto();
+  T.v.natal();
   T.v.promo();
   T.v.temporada();
   T.v.gelados();

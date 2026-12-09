@@ -22,7 +22,9 @@
    - etiquetas ..... usadas no quiz "Descubra seu café" (lista completa em data/quiz.js)
    - recomendadoPor  (opcional) nome de quem recomenda; aparece como assinatura abaixo da descrição (o nome não é traduzido)
    - promocaoElegivel  false = fica fora do sorteio da Promoção do dia
-   - selo .......... (opcional) "favorito" = etiqueta "Favorito da casa"
+   - quizElegivel .. (opcional) false = nunca é sugerido pelo quiz (ex.: o Combo de Natal)
+   - natal ......... (só em CATEGORIAS) true = categoria do Natal; some quando CONFIG.natal.ativo é false
+   - selo .......... (opcional) "favorito" = etiqueta "Favorito da casa"; "natal" = etiqueta "Só em dezembro"
    - servidoEm ..... (opcional) "xícara" ou "copo". Aparece na tela de detalhe
    - serve ......... (opcional) número de pessoas
    - pedido ........ (opcional) false = item só informativo, sem botão de adicionar
@@ -32,6 +34,14 @@
    ========================================================== */
 
 const CATEGORIAS = [
+  {
+    "id": "natal",
+    "grupo": "bebidas",
+    "nome": "Combo de Natal",
+    "nota": "Só em dezembro.",
+    "sobre": "O combo de Natal da casa: cappuccino de biscoito de gengibre com baunilha e bauru no pão francês. Fica no cardápio só em dezembro.",
+    "natal": true
+  },
   {
     "id": "espressos",
     "grupo": "bebidas",
@@ -456,6 +466,31 @@ const OPCOES = {
 };
 
 const MENU = [
+  {
+    "id": "natal-combo",
+    "grupo": "bebidas",
+    "categoria": "natal",
+    "nome": "Cappuccino de Biscoito de Gengibre + Bauru",
+    "nomeCompleto": "Combo de Natal — Cappuccino de Biscoito de Gengibre + Bauru",
+    "descricaoCurta": "Cappuccino de biscoito de gengibre + bauru no pão francês.",
+    "descricao": "",
+    "ingredientes": [
+      "Cappuccino: canela, gengibre, pimenta-da-jamaica, noz-moscada, cravo-da-índia, cardamomo e baunilha",
+      "Bauru: pão francês, queijo, requeijão, presunto, tempero verde e tomate em rodelas fininhas"
+    ],
+    "tamanhos": [
+      { "rotulo": "M", "ml": null, "preco": 26.0 },
+      { "rotulo": "G", "ml": null, "preco": 28.0 }
+    ],
+    "opcoes": [],
+    "preparo": "",
+    "fichaTecnica": null,
+    "foto": "assets/fotos/natal-combo.jpg",
+    "etiquetas": [],
+    "selo": "natal",
+    "promocaoElegivel": false,
+    "quizElegivel": false
+  },
   {
     "id": "espresso",
     "grupo": "bebidas",

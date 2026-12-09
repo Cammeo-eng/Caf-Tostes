@@ -14,7 +14,8 @@ T.v.topo = () => {
   const el = $("#status");
   el.className = "status " + (s.aberto ? "on" : "off");
   el.innerHTML = `<i class="xic" aria-hidden="true"></i>${E(s.texto)}`;
-  $("#marquee .marquee-trilho").innerHTML = `<span>${E(T.cfg("marquee", CONFIG.marquee))}</span>`.repeat(4);
+  const mq = T.natalAtivo ? T.cfg("natal.marquee", CONFIG.natal.marquee) : T.cfg("marquee", CONFIG.marquee);
+  $("#marquee .marquee-trilho").innerHTML = `<span>${E(mq)}</span>`.repeat(4);
   const m = $("#mesa-linha");
   if (T.cart.daUrl && T.cart.st.modo === "mesa") { m.hidden = false; m.textContent = T.t("mesa", { n: T.cart.st.mesa }); } else m.hidden = true;
   $(".btn-menu").setAttribute("aria-label", T.t("abrirMenu"));
@@ -105,6 +106,38 @@ T.acts["combo-add"] = (el) => {
   T.toast(T.t("comboAdicionado"), { act: "open-pedido", rotulo: T.t("verPedido") });
 };
 
+/* ---------- destaque do Combo de Natal (CONFIG.natal) ---------- */
+T.v.natal = () => {
+  const sec = $("#natal"), n = CONFIG.natal, it = T.natalAtivo && n && T.item(n.item);
+  document.body.classList.toggle("natal", !!T.natalAtivo);
+  if (!it) { sec.hidden = true; sec.innerHTML = ""; return; }
+  sec.hidden = false;
+  sec.setAttribute("aria-label", T.t("natalTitulo"));
+  const m = it.tamanhos.find((t) => t.rotulo === "M") || it.tamanhos[0], g = it.tamanhos.find((t) => t.rotulo === "G");
+  const precos = (g ? [m, g] : [m]).map((t) => `<span><small>${E(T.rot(t.rotulo))}</small> ${T.money(t.preco)}</span>`).join("");
+  // neve: posições fixas (sem Math.random)
+  const neve = [[5,2,0,8],[12,3,2.2,9],[21,2,1,7.5],[30,3,3.6,8.8],[39,2,.4,9.6],[52,3,2.9,8],[61,2,1.5,9.2],[70,3,4.2,7.8],[79,2,.9,8.6],[88,3,3.1,9.4],[95,2,1.9,8.2]];
+  sec.innerHTML = `
+    <div class="natal-card">
+      <span class="natal-luzes" aria-hidden="true"></span>
+      <span class="natal-neve" aria-hidden="true">${neve.map(([x, r, d, t]) => `<i style="left:${x}%;width:${r * 2}px;height:${r * 2}px;animation-delay:-${d}s;animation-duration:${t}s"></i>`).join("")}</span>
+      <div class="natal-txt">
+        <span class="natal-selo">✦ ${E(T.t("natalSelo"))}</span>
+        <h2 class="natal-titulo">${E(T.t("natalTitulo"))}</h2>
+        <p class="natal-texto">${E(T.t("natalTexto"))}</p>
+      </div>
+      <div class="natal-arte">
+        <button type="button" class="natal-foto" data-act="open-item" data-id="${E(it.id)}" aria-label="${E(T.t("natalAria"))}">${T.foto(n.foto || it.foto, T.nome(it), "bebidas", 150, 150, "natal-foto-img", it)}</button>
+        <img class="natal-mascote" src="${E(n.mascote)}" alt="${E(T.t("natalMascoteAlt"))}" width="96" height="105" decoding="async" onerror="this.remove()">
+      </div>
+      <div class="natal-acoes">
+        <p class="natal-preco">${precos}</p>
+        <button type="button" class="btn btn-creme natal-btn" data-act="open-item" data-id="${E(it.id)}" aria-label="${E(T.t("natalAria"))}">${E(T.t("natalBotao"))}</button>
+      </div>
+      <p class="natal-fala">${E(T.t("natalFala"))}</p>
+    </div>`;
+};
+
 /* ---------- destaque dos cafés gelados (site separado) ---------- */
 T.v.gelados = () => {
   const sec = $("#gelados");
@@ -189,6 +222,7 @@ T.v.card = (i) => {
   const tags = [];
   const tx = T.itemTxt(i);
   if (i.selo === "favorito") tags.push(`<span class="tag tag-fav">${E(T.t("favoritoCasa"))}</span>`);
+  if (i.selo === "natal") tags.push(`<span class="tag tag-natal">${E(T.t("natalTag"))}</span>`);
   if (i.serve) tags.push(`<span class="tag">${E(T.t("serveCurto", { n: i.serve }))}</span>`);
   const preco = !pedivel
     ? `<span class="consulte">${E(T.t("consulteBalcao"))}</span>`
@@ -250,7 +284,7 @@ T.v.cardapio = (grupo) => {
   $("#" + grupo).innerHTML = `
     <div class="cardapio-topo"><h2 id="${grupo}-titulo" class="titulo">${E(T.t(GRUPOS[grupo]))}</h2><img class="sticker-grupo" src="assets/ilustracoes/stickers/${grupo === "bebidas" ? "xicara-latte" : "croissant"}.svg" alt="" width="32" height="32"></div>
     <div class="tabs-wrap"><div class="tabs" role="tablist" aria-label="${E(T.t("categoriasAria"))}">
-      ${cats.map((c) => `<button type="button" role="tab" class="tab" id="tab-${c.id}" aria-selected="${c.id === ativa[grupo]}" data-act="cat" data-grupo="${grupo}" data-cat="${c.id}">${c.sazonal ? `<span class="tab-sazonal" aria-hidden="true">✦</span> ` : ""}${E(T.catTxt(c).nome)}</button>`).join("")}
+      ${cats.map((c) => `<button type="button" role="tab" class="tab" id="tab-${c.id}" aria-selected="${c.id === ativa[grupo]}" data-act="cat" data-grupo="${grupo}" data-cat="${c.id}">${c.sazonal || c.natal ? `<span class="tab-sazonal" aria-hidden="true">✦</span> ` : ""}${E(T.catTxt(c).nome)}</button>`).join("")}
     </div></div>
     <div class="painel" role="tabpanel">${T.v.painel(grupo)}</div>`;
   T.v.swipe(grupo);

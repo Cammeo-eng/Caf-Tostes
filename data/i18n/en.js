@@ -23,6 +23,14 @@
 window.I18N = window.I18N || {};
 window.I18N.en = {
   "ui": {
+    "natalSelo": "December only",
+    "natalTitulo": "Christmas Combo",
+    "natalTexto": "Gingerbread cappuccino + bauru sandwich on French roll.",
+    "natalBotao": "See the combo",
+    "natalFala": "Ho ho ho! This is my favorite combo of the year.",
+    "natalAria": "Christmas Combo: see details",
+    "natalMascoteAlt": "Seu Lukinha, the TOSTES café mascot, wearing a Santa hat",
+    "natalTag": "December only",
     "idioma": "Language",
     "abertoAgora": "Open now",
     "fechadoAbre": "Closed · opens {dia} at {hora}",
@@ -172,6 +180,7 @@ window.I18N.en = {
     "daGelados": "From the iced coffee menu"
   },
   "config": {
+    "natal.marquee": "Merry Christmas ✦ Christmas Combo, December only ✦ coffee to the millimeter ✦ 84+ beans ✦ made to order ✦",
     "marquee": "coffee to the millimeter ✦ 84+ beans ✦ made to order ✦ Fazenda Rio Grande ✦",
     "fidelidade.gancho": "Did you know?",
     "fidelidade.titulo": "Your next coffee could be on us.",
@@ -191,6 +200,11 @@ window.I18N.en = {
     "Único": "One size"
   },
   "categorias": {
+    "natal": {
+      "nome": "Christmas Combo",
+      "nota": "December only.",
+      "sobre": "The house Christmas combo: gingerbread cappuccino with vanilla and a bauru sandwich on French roll. On the menu only in December."
+    },
     "espressos": {
       "nome": "Espressos",
       "nota": "No milk. Served in a cup.",
@@ -392,6 +406,12 @@ window.I18N.en = {
     }
   },
   "itens": {
+    "natal-combo": {
+      "nome": "Gingerbread Cappuccino + Bauru",
+      "nomeCompleto": "Christmas Combo — Gingerbread Cappuccino + Bauru",
+      "descricaoCurta": "Gingerbread cappuccino + bauru sandwich on French roll.",
+      "ingredientes": ["Cappuccino: cinnamon, ginger, allspice, nutmeg, clove, cardamom and vanilla", "Bauru: French roll, cheese, requeijão (creamy cheese spread), ham, fresh herbs and thinly sliced tomato"]
+    },
     "espresso": {
       "nome": "Espresso",
       "descricaoCurta": "Pure, intense coffee, pulled to order.",

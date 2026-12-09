@@ -22,6 +22,9 @@ T.reduzMovimento = () => window.matchMedia && matchMedia("(prefers-reduced-motio
 /* ---------- categorias pausadas e temporada ---------- */
 // CONFIG.categoriasPausadas: categorias fora do cardápio por enquanto (nada é apagado; para voltar, tire o id da lista).
 T.pausadas = new Set(CONFIG.categoriasPausadas || []);
+// CONFIG.natal.ativo=false: as categorias de Natal (natal: true) e seus itens saem do cardápio, como uma categoria pausada.
+T.natalAtivo = !!(CONFIG.natal && CONFIG.natal.ativo);
+if (!T.natalAtivo) CATEGORIAS.forEach((c) => { if (c.natal) T.pausadas.add(c.id); });
 T.todosItens = {};                                   // todos os itens, inclusive os pausados (só para reconhecer ids antigos)
 MENU.forEach((i) => { T.todosItens[i.id] = i; });
 T.itensPausados = new Set(CONFIG.itensPausados || []);   // CONFIG.itensPausados: itens avulsos indisponíveis por enquanto
