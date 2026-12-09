@@ -55,10 +55,7 @@ const CONFIG = {
   categoriasPausadas: ["waffle-americano", "gelados"],
 
   // Itens indisponíveis por enquanto (ids). Nada é apagado; para voltar, tire o id da lista.
-  itensPausados: [
-    // pausado por pedido (01/12). Para voltar, tire o id da lista e suba o ?v=
-    "croissants-creme-de-avela-e-morangos"
-  ],
+  itensPausados: [],
 
   // Sticker usado no lugar da foto quando o item ainda não tem foto
   stickerCategoria: {
