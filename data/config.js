@@ -70,7 +70,7 @@ const CONFIG = {
 
   // Sticker usado no lugar da foto quando o item ainda não tem foto
   stickerCategoria: {
-    "natal": "xicaras", "espressos": "tamper", "espressos-com-leite": "xicara-latte", "coados": "filtro-papel",
+    "natal": "presente", "espressos": "tamper", "espressos-com-leite": "xicara-latte", "coados": "filtro-papel",
     "docinhos": "xicaras", "autorais": "leiteira", "chocolate-quente": "xicaras",
     "gelados": "copo-latte", "matcha": "copo-latte", "chai": "xicara-latte", "drinks": "copo-viagem-2",
     "croissants-salgados": "croissant", "croissants-doces": "croissant-2",
