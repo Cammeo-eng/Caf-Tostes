@@ -244,3 +244,6 @@ Formato: data · assunto · decisão · quem decidiu.
 - Folhinhas de azevinho (`natal-folha.svg`) e bagas vermelhas caindo devagar (`#natal-cai`, 10 peças, posições fixas, opacidade .65, `pointer-events: none`). Some com `prefers-reduced-motion`, assim como o piscar das luzes. Exceção combinada à regra de "nada sobre texto": as peças são pequenas, passam rápido e não bloqueiam toque.
 - Presentinhos (`natal-presentes.svg`) no balão do Seu Lukinha; sticker `stickers/presente.svg` para a categoria `natal`.
 - Card do Combo de Natal em verde natalino, selo e etiqueta em vermelho, faixa que corre vermelha, aba "Combo de Natal" vermelha com ✦ dourado, azevinho dos divisores em verde e vermelho natalinos.
+
+## 11/12 — Opções com frango pausadas de novo
+- A pedido do Fabrício, os 5 itens com frango voltaram a `CONFIG.itensPausados`. Favorito some; quiz usa a sugestão padrão na regra "amargo". Para voltar: esvaziar a lista e subir o `?v=`.
