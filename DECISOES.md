@@ -247,3 +247,6 @@ Formato: data · assunto · decisão · quem decidiu.
 
 ## 11/12 — Opções com frango pausadas de novo
 - A pedido do Fabrício, os 5 itens com frango voltaram a `CONFIG.itensPausados`. Favorito some; quiz usa a sugestão padrão na regra "amargo". Para voltar: esvaziar a lista e subir o `?v=`.
+
+## 12/12 — Opções com frango reativadas
+- A pedido do Fabrício, `itensPausados` voltou a ficar vazio: os 5 itens com frango e o favorito voltaram.
