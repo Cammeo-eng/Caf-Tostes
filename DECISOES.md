@@ -250,3 +250,6 @@ Formato: data · assunto · decisão · quem decidiu.
 
 ## 12/12 — Opções com frango reativadas
 - A pedido do Fabrício, `itensPausados` voltou a ficar vazio: os 5 itens com frango e o favorito voltaram.
+
+## 14/12 — Waffle Mineiro pausado
+- A pedido do Fabrício, a categoria `waffle-mineiro` entrou em `CONFIG.categoriasPausadas` (todos os waffles mineiros). Nada foi apagado. O quiz usa as `reserva` da HARMONIZACAO (croissants) onde o acompanhamento era waffle. Para voltar: tirar o id da lista e subir o `?v=`.

@@ -63,7 +63,7 @@ const CONFIG = {
   promocao: { ativa: true, desconto: 0.10, combos: 2 },
 
   // Categorias fora do cardápio por enquanto. Para voltar, tire o id da lista.
-  categoriasPausadas: ["waffle-americano", "gelados"],
+  categoriasPausadas: ["waffle-americano", "gelados", "waffle-mineiro"],   // waffle-mineiro pausado em 14/12
 
   // Itens indisponíveis por enquanto (ids). Nada é apagado; para voltar, tire o id da lista.
   itensPausados: [],
