@@ -253,3 +253,6 @@ Formato: data · assunto · decisão · quem decidiu.
 
 ## 14/12 — Waffle Mineiro pausado
 - A pedido do Fabrício, a categoria `waffle-mineiro` entrou em `CONFIG.categoriasPausadas` (todos os waffles mineiros). Nada foi apagado. O quiz usa as `reserva` da HARMONIZACAO (croissants) onde o acompanhamento era waffle. Para voltar: tirar o id da lista e subir o `?v=`.
+
+## 16/12 — Opções com morango pausadas
+- A pedido do Fabrício, os itens com morango entraram em `CONFIG.itensPausados` (5 itens; os waffles com morango já estavam fora com as categorias pausadas). Nada foi apagado. No quiz, a regra "refrescante" cai na sugestão padrão (waffle e reserva com morango estão fora). Para voltar: esvaziar a lista e subir o `?v=`.
