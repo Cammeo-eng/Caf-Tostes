@@ -66,7 +66,10 @@ const CONFIG = {
   categoriasPausadas: ["waffle-americano", "gelados", "waffle-mineiro"],   // waffle-mineiro pausado em 14/12
 
   // Itens indisponíveis por enquanto (ids). Nada é apagado; para voltar, tire o id da lista.
-  itensPausados: [],
+  itensPausados: [
+    // pausados por pedido (16/12): todas as opções com morango. Para voltar, tire os ids da lista e suba o ?v=
+    "matcha-com-leite-de-morango", "cha-de-morangos", "croissants-creme-de-avela-e-morangos", "toast-morango-avela", "smoothie-morango-baunilha"
+  ],
 
   // Sticker usado no lugar da foto quando o item ainda não tem foto
   stickerCategoria: {
