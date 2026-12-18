@@ -260,3 +260,10 @@ Formato: data · assunto · decisão · quem decidiu.
 ## 18/12 — Frango pausado e Waffle Mineiro de volta
 - A pedido do Fabrício: os 5 itens com frango entraram em `CONFIG.itensPausados` e a categoria `waffle-mineiro` saiu de `categoriasPausadas`. O waffle mineiro de frango fica fora pelo item.
 - A pausa dos itens com morango (16/12) continua valendo: como a categoria voltou, `waffle-mineiro-morangos-e-avela` entrou em `itensPausados` para não reaparecer. Para voltar com ele, tirar o id da lista.
+
+## 18/12 — Chás Leão (quente e gelado)
+- 5 itens novos em `drinks`, cada um com dois tamanhos: **Quente** (200 ml) e **Gelado** (500 ml): Xô TPM, Amora/Mirtilo/Baunilha, Hibisco/Rosa Silvestre/Amora, Maçã com Canela, Morango e Hortelã. Ingredientes copiados das caixas enviadas. As fotos das caixas não foram usadas como foto do item (aparece o sticker até haver foto em `assets/fotos/<id>.jpg`).
+- **Preços não informados:** usei os dos chás atuais (Quente R$ 8,00, Gelado R$ 12,00) com `precoAConfirmar: true` (anotação interna). Fabrício precisa confirmar.
+- Xô TPM e Morango e Hortelã têm morango: entram já pausados em `itensPausados` (pausa de morango de 16/12). Para ativar, tirar os ids da lista e subir o `?v=`.
+- Fora do sorteio da Promoção do dia e do quiz (`promocaoElegivel/quizElegivel: false`) até confirmar preços.
+- EN/ES: nomes, descrições e o rótulo "Quente" (Hot/Caliente) são traduções minhas; revisar.

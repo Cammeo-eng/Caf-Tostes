@@ -196,6 +196,7 @@ window.I18N.es = {
     "P": "P",
     "M": "M",
     "G": "G",
+    "Quente": "Caliente",
     "Gelado": "Helado",
     "Único": "Único"
   },
@@ -906,6 +907,68 @@ window.I18N.es = {
         "Té",
         "Hielo",
         "Limón"
+      ]
+    },
+    "cha-leao-xo-tpm": {
+      "nome": "Té Leão Xô TPM",
+      "descricaoCurta": "Cereza, fresa y vainilla.",
+      "ingredientes": [
+        "Hibisco",
+        "Melisa",
+        "Cacao",
+        "Stevia",
+        "Fresa",
+        "Cereza",
+        "Vainilla"
+      ],
+      "descricao": "Contiene aromatizante."
+    },
+    "cha-leao-amora-mirtilo-baunilha": {
+      "nome": "Té Leão Mora, Arándano y Vainilla",
+      "descricaoCurta": "Mora, arándano y vainilla.",
+      "ingredientes": [
+        "Manzana",
+        "Hibisco",
+        "Naranja",
+        "Remolacha",
+        "Rosa silvestre",
+        "Stevia",
+        "Achicoria",
+        "Mora",
+        "Arándano",
+        "Frambuesa",
+        "Cardamomo",
+        "Vainilla"
+      ]
+    },
+    "cha-leao-hibisco-rosa-silvestre-amora": {
+      "nome": "Té Leão Hibisco, Rosa Silvestre y Mora",
+      "descricaoCurta": "Hibisco, rosa silvestre y mora.",
+      "ingredientes": [
+        "Manzana",
+        "Hibisco",
+        "Rosa silvestre",
+        "Mora"
+      ]
+    },
+    "cha-leao-maca-canela": {
+      "nome": "Té Leão Manzana con Canela",
+      "descricaoCurta": "Manzana con canela.",
+      "ingredientes": [
+        "Manzana",
+        "Canela"
+      ]
+    },
+    "cha-leao-morango-hortela": {
+      "nome": "Té Leão Fresa y Menta",
+      "descricaoCurta": "Fresa y menta.",
+      "ingredientes": [
+        "Hibisco",
+        "Menta",
+        "Manzana",
+        "Naranja amarga",
+        "Remolacha",
+        "Fresa"
       ]
     },
     "cha-de-morangos": {

@@ -3441,6 +3441,229 @@ const MENU = [
     "promocaoElegivel": true
   },
   {
+    "id": "cha-leao-xo-tpm",
+    "grupo": "bebidas",
+    "categoria": "drinks",
+    "nome": "Chá Leão Xô TPM",
+    "descricaoCurta": "Cereja, morango e baunilha.",
+    "descricao": "Contém aromatizante.",
+    "ingredientes": [
+      "Hibisco",
+      "Melissa",
+      "Cacau",
+      "Estévia",
+      "Morango",
+      "Cereja",
+      "Baunilha"
+    ],
+    "tamanhos": [
+      {
+        "rotulo": "Quente",
+        "ml": 200,
+        "preco": 8.0
+      },
+      {
+        "rotulo": "Gelado",
+        "ml": 500,
+        "preco": 12.0
+      }
+    ],
+    "opcoes": [],
+    "preparo": "",
+    "fichaTecnica": null,
+    "foto": "assets/fotos/cha-leao-xo-tpm.jpg",
+    "etiquetas": [
+      "sem-leite",
+      "leve",
+      "sem-cafe",
+      "cafeina-baixa",
+      "herbal",
+      "doce",
+      "frutado",
+      "morango"
+    ],
+    "promocaoElegivel": false,
+    "quizElegivel": false,
+    "precoAConfirmar": true
+  },
+  {
+    "id": "cha-leao-amora-mirtilo-baunilha",
+    "grupo": "bebidas",
+    "categoria": "drinks",
+    "nome": "Chá Leão Amora, Mirtilo e Baunilha",
+    "descricaoCurta": "Amora, mirtilo e baunilha.",
+    "descricao": "",
+    "ingredientes": [
+      "Maçã",
+      "Hibisco",
+      "Laranja",
+      "Beterraba",
+      "Rosa silvestre",
+      "Estévia",
+      "Chicória",
+      "Amora",
+      "Mirtilo",
+      "Framboesa",
+      "Cardamomo",
+      "Baunilha"
+    ],
+    "tamanhos": [
+      {
+        "rotulo": "Quente",
+        "ml": 200,
+        "preco": 8.0
+      },
+      {
+        "rotulo": "Gelado",
+        "ml": 500,
+        "preco": 12.0
+      }
+    ],
+    "opcoes": [],
+    "preparo": "",
+    "fichaTecnica": null,
+    "foto": "assets/fotos/cha-leao-amora-mirtilo-baunilha.jpg",
+    "etiquetas": [
+      "sem-leite",
+      "leve",
+      "sem-cafe",
+      "cafeina-baixa",
+      "herbal",
+      "doce",
+      "frutado"
+    ],
+    "promocaoElegivel": false,
+    "quizElegivel": false,
+    "precoAConfirmar": true
+  },
+  {
+    "id": "cha-leao-hibisco-rosa-silvestre-amora",
+    "grupo": "bebidas",
+    "categoria": "drinks",
+    "nome": "Chá Leão Hibisco, Rosa Silvestre e Amora",
+    "descricaoCurta": "Hibisco, rosa silvestre e amora.",
+    "descricao": "",
+    "ingredientes": [
+      "Maçã",
+      "Hibisco",
+      "Rosa silvestre",
+      "Amora"
+    ],
+    "tamanhos": [
+      {
+        "rotulo": "Quente",
+        "ml": 200,
+        "preco": 8.0
+      },
+      {
+        "rotulo": "Gelado",
+        "ml": 500,
+        "preco": 12.0
+      }
+    ],
+    "opcoes": [],
+    "preparo": "",
+    "fichaTecnica": null,
+    "foto": "assets/fotos/cha-leao-hibisco-rosa-silvestre-amora.jpg",
+    "etiquetas": [
+      "sem-leite",
+      "leve",
+      "sem-cafe",
+      "cafeina-baixa",
+      "herbal",
+      "frutado"
+    ],
+    "promocaoElegivel": false,
+    "quizElegivel": false,
+    "precoAConfirmar": true
+  },
+  {
+    "id": "cha-leao-maca-canela",
+    "grupo": "bebidas",
+    "categoria": "drinks",
+    "nome": "Chá Leão Maçã com Canela",
+    "descricaoCurta": "Maçã com canela.",
+    "descricao": "",
+    "ingredientes": [
+      "Maçã",
+      "Canela"
+    ],
+    "tamanhos": [
+      {
+        "rotulo": "Quente",
+        "ml": 200,
+        "preco": 8.0
+      },
+      {
+        "rotulo": "Gelado",
+        "ml": 500,
+        "preco": 12.0
+      }
+    ],
+    "opcoes": [],
+    "preparo": "",
+    "fichaTecnica": null,
+    "foto": "assets/fotos/cha-leao-maca-canela.jpg",
+    "etiquetas": [
+      "sem-leite",
+      "leve",
+      "sem-cafe",
+      "cafeina-baixa",
+      "herbal",
+      "doce",
+      "especiarias"
+    ],
+    "promocaoElegivel": false,
+    "quizElegivel": false,
+    "precoAConfirmar": true
+  },
+  {
+    "id": "cha-leao-morango-hortela",
+    "grupo": "bebidas",
+    "categoria": "drinks",
+    "nome": "Chá Leão Morango e Hortelã",
+    "descricaoCurta": "Morango e hortelã.",
+    "descricao": "",
+    "ingredientes": [
+      "Hibisco",
+      "Hortelã",
+      "Maçã",
+      "Laranja amarga",
+      "Beterraba",
+      "Morango"
+    ],
+    "tamanhos": [
+      {
+        "rotulo": "Quente",
+        "ml": 200,
+        "preco": 8.0
+      },
+      {
+        "rotulo": "Gelado",
+        "ml": 500,
+        "preco": 12.0
+      }
+    ],
+    "opcoes": [],
+    "preparo": "",
+    "fichaTecnica": null,
+    "foto": "assets/fotos/cha-leao-morango-hortela.jpg",
+    "etiquetas": [
+      "sem-leite",
+      "leve",
+      "sem-cafe",
+      "cafeina-baixa",
+      "herbal",
+      "doce",
+      "refrescante",
+      "morango",
+      "frutado"
+    ],
+    "promocaoElegivel": false,
+    "quizElegivel": false,
+    "precoAConfirmar": true
+  },
+  {
     "id": "soda-italiana",
     "grupo": "bebidas",
     "categoria": "drinks",
