@@ -267,3 +267,5 @@ Formato: data · assunto · decisão · quem decidiu.
 - Xô TPM e Morango e Hortelã têm morango: entram já pausados em `itensPausados` (pausa de morango de 16/12). Para ativar, tirar os ids da lista e subir o `?v=`.
 - Fora do sorteio da Promoção do dia e do quiz (`promocaoElegivel/quizElegivel: false`) até confirmar preços.
 - EN/ES: nomes, descrições e o rótulo "Quente" (Hot/Caliente) são traduções minhas; revisar.
+
+- **Atualização (18/12):** Xô TPM e Morango e Hortelã liberados (tirados de `itensPausados`), a pedido do Fabrício.
