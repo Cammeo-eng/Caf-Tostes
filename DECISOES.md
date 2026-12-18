@@ -256,3 +256,7 @@ Formato: data · assunto · decisão · quem decidiu.
 
 ## 16/12 — Opções com morango pausadas
 - A pedido do Fabrício, os itens com morango entraram em `CONFIG.itensPausados` (5 itens; os waffles com morango já estavam fora com as categorias pausadas). Nada foi apagado. No quiz, a regra "refrescante" cai na sugestão padrão (waffle e reserva com morango estão fora). Para voltar: esvaziar a lista e subir o `?v=`.
+
+## 18/12 — Frango pausado e Waffle Mineiro de volta
+- A pedido do Fabrício: os 5 itens com frango entraram em `CONFIG.itensPausados` e a categoria `waffle-mineiro` saiu de `categoriasPausadas`. O waffle mineiro de frango fica fora pelo item.
+- A pausa dos itens com morango (16/12) continua valendo: como a categoria voltou, `waffle-mineiro-morangos-e-avela` entrou em `itensPausados` para não reaparecer. Para voltar com ele, tirar o id da lista.
