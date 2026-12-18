@@ -196,6 +196,7 @@ window.I18N.en = {
     "P": "S",
     "M": "M",
     "G": "L",
+    "Quente": "Hot",
     "Gelado": "Iced",
     "Único": "One size"
   },
@@ -906,6 +907,68 @@ window.I18N.en = {
         "Tea",
         "Ice",
         "Lime"
+      ]
+    },
+    "cha-leao-xo-tpm": {
+      "nome": "Leão Tea Xô TPM",
+      "descricaoCurta": "Cherry, strawberry and vanilla.",
+      "ingredientes": [
+        "Hibiscus",
+        "Lemon balm",
+        "Cocoa",
+        "Stevia",
+        "Strawberry",
+        "Cherry",
+        "Vanilla"
+      ],
+      "descricao": "Contains flavoring."
+    },
+    "cha-leao-amora-mirtilo-baunilha": {
+      "nome": "Leão Tea Blackberry, Blueberry and Vanilla",
+      "descricaoCurta": "Blackberry, blueberry and vanilla.",
+      "ingredientes": [
+        "Apple",
+        "Hibiscus",
+        "Orange",
+        "Beetroot",
+        "Wild rose",
+        "Stevia",
+        "Chicory",
+        "Blackberry",
+        "Blueberry",
+        "Raspberry",
+        "Cardamom",
+        "Vanilla"
+      ]
+    },
+    "cha-leao-hibisco-rosa-silvestre-amora": {
+      "nome": "Leão Tea Hibiscus, Wild Rose and Blackberry",
+      "descricaoCurta": "Hibiscus, wild rose and blackberry.",
+      "ingredientes": [
+        "Apple",
+        "Hibiscus",
+        "Wild rose",
+        "Blackberry"
+      ]
+    },
+    "cha-leao-maca-canela": {
+      "nome": "Leão Tea Apple with Cinnamon",
+      "descricaoCurta": "Apple with cinnamon.",
+      "ingredientes": [
+        "Apple",
+        "Cinnamon"
+      ]
+    },
+    "cha-leao-morango-hortela": {
+      "nome": "Leão Tea Strawberry and Mint",
+      "descricaoCurta": "Strawberry and mint.",
+      "ingredientes": [
+        "Hibiscus",
+        "Mint",
+        "Apple",
+        "Bitter orange",
+        "Beetroot",
+        "Strawberry"
       ]
     },
     "cha-de-morangos": {

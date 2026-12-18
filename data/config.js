@@ -70,7 +70,10 @@ const CONFIG = {
     // pausados por pedido (16/12): todas as opções com morango. Para voltar, tire os ids da lista e suba o ?v=
     "matcha-com-leite-de-morango", "cha-de-morangos", "croissants-creme-de-avela-e-morangos", "toast-morango-avela", "smoothie-morango-baunilha", "waffle-mineiro-morangos-e-avela",
     // frango pausado em 18/12
-    "croissants-frango-com-requeijao-e-queijo", "gratinados-frango-cremoso", "toast-frango-cremoso", "brunches-omelete-de-frango-cremoso", "waffle-mineiro-frango"
+    "croissants-frango-com-requeijao-e-queijo", "gratinados-frango-cremoso", "toast-frango-cremoso", "brunches-omelete-de-frango-cremoso", "waffle-mineiro-frango",
+    // chás Leão com morango (pausados junto com as opções de morango)
+    "cha-leao-xo-tpm",
+    "cha-leao-morango-hortela"
   ],
 
   // Sticker usado no lugar da foto quando o item ainda não tem foto
