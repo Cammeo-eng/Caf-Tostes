@@ -67,8 +67,7 @@ const CONFIG = {
 
   // Itens indisponíveis por enquanto (ids). Nada é apagado; para voltar, tire o id da lista.
   itensPausados: [
-    // pausados por pedido (16/12): todas as opções com morango. Para voltar, tire os ids da lista e suba o ?v=
-    "matcha-com-leite-de-morango", "cha-de-morangos", "croissants-creme-de-avela-e-morangos", "toast-morango-avela", "smoothie-morango-baunilha", "waffle-mineiro-morangos-e-avela",
+    // morango voltou em 18/12 (pausado em 16/12)
     // frango pausado em 18/12
     "croissants-frango-com-requeijao-e-queijo", "gratinados-frango-cremoso", "toast-frango-cremoso", "brunches-omelete-de-frango-cremoso", "waffle-mineiro-frango"
   ],

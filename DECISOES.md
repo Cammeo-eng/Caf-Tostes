@@ -269,3 +269,6 @@ Formato: data · assunto · decisão · quem decidiu.
 - EN/ES: nomes, descrições e o rótulo "Quente" (Hot/Caliente) são traduções minhas; revisar.
 
 - **Atualização (18/12):** Xô TPM e Morango e Hortelã liberados (tirados de `itensPausados`), a pedido do Fabrício.
+
+## 18/12 — Itens com morango voltam
+- Saíram de `itensPausados`: matcha com leite de morango, chá de morangos, croissant de creme de avelã e morangos, toast morango e avelã, waffle mineiro de morangos e avelã. O smoothie morango e baunilha segue oculto porque os Smoothies estão fora (`temporada.ativa: false`). Os chás Leão com morango já tinham sido liberados.
