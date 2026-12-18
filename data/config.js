@@ -63,12 +63,14 @@ const CONFIG = {
   promocao: { ativa: true, desconto: 0.10, combos: 2 },
 
   // Categorias fora do cardápio por enquanto. Para voltar, tire o id da lista.
-  categoriasPausadas: ["waffle-americano", "gelados", "waffle-mineiro"],   // waffle-mineiro pausado em 14/12
+  categoriasPausadas: ["waffle-americano", "gelados"],   // waffle-mineiro voltou em 18/12
 
   // Itens indisponíveis por enquanto (ids). Nada é apagado; para voltar, tire o id da lista.
   itensPausados: [
     // pausados por pedido (16/12): todas as opções com morango. Para voltar, tire os ids da lista e suba o ?v=
-    "matcha-com-leite-de-morango", "cha-de-morangos", "croissants-creme-de-avela-e-morangos", "toast-morango-avela", "smoothie-morango-baunilha"
+    "matcha-com-leite-de-morango", "cha-de-morangos", "croissants-creme-de-avela-e-morangos", "toast-morango-avela", "smoothie-morango-baunilha", "waffle-mineiro-morangos-e-avela",
+    // frango pausado em 18/12
+    "croissants-frango-com-requeijao-e-queijo", "gratinados-frango-cremoso", "toast-frango-cremoso", "brunches-omelete-de-frango-cremoso", "waffle-mineiro-frango"
   ],
 
   // Sticker usado no lugar da foto quando o item ainda não tem foto
