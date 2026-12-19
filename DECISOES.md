@@ -272,3 +272,7 @@ Formato: data · assunto · decisão · quem decidiu.
 
 ## 18/12 — Itens com morango voltam
 - Saíram de `itensPausados`: matcha com leite de morango, chá de morangos, croissant de creme de avelã e morangos, toast morango e avelã, waffle mineiro de morangos e avelã. O smoothie morango e baunilha segue oculto porque os Smoothies estão fora (`temporada.ativa: false`). Os chás Leão com morango já tinham sido liberados.
+
+## 19/12 — Frango volta, Waffle Mineiro pausado
+- `itensPausados: []`: os 5 itens com frango e o favorito (Gratinado de frango) voltaram.
+- `waffle-mineiro` entrou em `categoriasPausadas` (junto com waffle-americano e gelados). Para voltar, tirar o id e subir o `?v=`.

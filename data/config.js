@@ -63,13 +63,12 @@ const CONFIG = {
   promocao: { ativa: true, desconto: 0.10, combos: 2 },
 
   // Categorias fora do cardápio por enquanto. Para voltar, tire o id da lista.
-  categoriasPausadas: ["waffle-americano", "gelados"],   // waffle-mineiro voltou em 18/12
+  categoriasPausadas: ["waffle-americano", "gelados", "waffle-mineiro"],   // waffle-mineiro pausado em 19/12
 
   // Itens indisponíveis por enquanto (ids). Nada é apagado; para voltar, tire o id da lista.
   itensPausados: [
     // morango voltou em 18/12 (pausado em 16/12)
-    // frango pausado em 18/12
-    "croissants-frango-com-requeijao-e-queijo", "gratinados-frango-cremoso", "toast-frango-cremoso", "brunches-omelete-de-frango-cremoso", "waffle-mineiro-frango"
+    // frango voltou em 19/12
   ],
 
   // Sticker usado no lugar da foto quando o item ainda não tem foto
