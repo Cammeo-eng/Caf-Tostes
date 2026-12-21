@@ -276,3 +276,6 @@ Formato: data · assunto · decisão · quem decidiu.
 ## 19/12 — Frango volta, Waffle Mineiro pausado
 - `itensPausados: []`: os 5 itens com frango e o favorito (Gratinado de frango) voltaram.
 - `waffle-mineiro` entrou em `categoriasPausadas` (junto com waffle-americano e gelados). Para voltar, tirar o id e subir o `?v=`.
+
+## 21/12 — Croissant de creme de avelã e morangos pausado
+- `croissants-creme-de-avela-e-morangos` em `itensPausados`. Para voltar, tirar o id e subir o `?v=`. No quiz, a reserva da regra "refrescante" não cobre esse item; vale a sugestão padrão se necessário.
