@@ -279,3 +279,6 @@ Formato: data · assunto · decisão · quem decidiu.
 
 ## 21/12 — Croissant de creme de avelã e morangos pausado
 - `croissants-creme-de-avela-e-morangos` em `itensPausados`. Para voltar, tirar o id e subir o `?v=`. No quiz, a reserva da regra "refrescante" não cobre esse item; vale a sugestão padrão se necessário.
+
+## 21/12 — Frango pausado até depois da meia-noite
+- Os 5 itens com frango voltam a `itensPausados` (o favorito some junto). Reativar em 22/12 após 00:00 (tirar os 5 ids e subir o `?v=`); agendado.
