@@ -282,3 +282,6 @@ Formato: data · assunto · decisão · quem decidiu.
 
 ## 21/12 — Frango pausado até depois da meia-noite
 - Os 5 itens com frango voltam a `itensPausados` (o favorito some junto). Reativar em 22/12 após 00:00 (tirar os 5 ids e subir o `?v=`); agendado.
+
+## 22/12 — Frango volta
+- Os 5 itens com frango saíram de `itensPausados` (reativação agendada em 21/12); o favorito voltou. Segue pausado só o croissant de creme de avelã e morangos.
