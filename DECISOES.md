@@ -285,3 +285,6 @@ Formato: data · assunto · decisão · quem decidiu.
 
 ## 22/12 — Frango volta
 - Os 5 itens com frango saíram de `itensPausados` (reativação agendada em 21/12); o favorito voltou. Segue pausado só o croissant de creme de avelã e morangos.
+
+## 22/12 — Croissant de creme de avelã e morangos volta
+- `itensPausados` ficou vazio. Seguem fora só as categorias pausadas (Waffle Mineiro, Waffle Americano, Gelados) e os Smoothies (temporada).
