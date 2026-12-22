@@ -69,8 +69,7 @@ const CONFIG = {
   itensPausados: [
     // morango voltou em 18/12 (pausado em 16/12)
     // frango voltou em 19/12
-    // croissant de creme de avelã e morangos pausado em 21/12
-    "croissants-creme-de-avela-e-morangos"
+    // croissant de creme de avelã e morangos voltou em 22/12
     // frango voltou em 22/12
   ],
 
