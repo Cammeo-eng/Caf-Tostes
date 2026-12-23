@@ -25,11 +25,13 @@ jobs:
           PASS: ${{ secrets.CAIXA_KEY_PASS }}
         run: |
           if [ -z "$B64" ] || [ -z "$PASS" ]; then
-            echo "::error::Faltam os segredos CAIXA_KEYSTORE_B64 e CAIXA_KEY_PASS (Settings › Secrets and variables › Actions)."
-            exit 1
+            echo "::warning::Sem os segredos CAIXA_KEYSTORE_B64 e CAIXA_KEY_PASS: só confiro se o app compila, sem publicar."
+            echo "TEM_CHAVE=0" >> "$GITHUB_ENV"
+          else
+            echo "$B64" | base64 -d > "$RUNNER_TEMP/caixa.keystore"
+            echo "CAIXA_KEYSTORE_FILE=$RUNNER_TEMP/caixa.keystore" >> "$GITHUB_ENV"
+            echo "TEM_CHAVE=1" >> "$GITHUB_ENV"
           fi
-          echo "$B64" | base64 -d > "$RUNNER_TEMP/caixa.keystore"
-          echo "CAIXA_KEYSTORE_FILE=$RUNNER_TEMP/caixa.keystore" >> "$GITHUB_ENV"
 
       - name: Colocar o caixa e o cardápio dentro do app
         run: |
@@ -50,9 +52,12 @@ jobs:
         working-directory: app-android
         env:
           CAIXA_KEY_PASS: ${{ secrets.CAIXA_KEY_PASS }}
-        run: gradle --no-daemon assembleRelease -PversionCode=${{ github.run_number }}
+        run: |
+          if [ "$TEM_CHAVE" = "1" ]; then gradle --no-daemon assembleRelease -PversionCode=${{ github.run_number }}
+          else gradle --no-daemon assembleDebug -PversionCode=${{ github.run_number }}; fi
 
       - name: Publicar em Releases
+        if: env.TEM_CHAVE == '1'
         env:
           GH_TOKEN: ${{ github.token }}
         run: |
