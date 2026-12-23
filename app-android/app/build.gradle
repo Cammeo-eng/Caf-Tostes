@@ -19,6 +19,10 @@ android {
             storePassword System.getenv('CAIXA_KEY_PASS')
             keyAlias 'caixa'
             keyPassword System.getenv('CAIXA_KEY_PASS')
+            // assinatura completa (v1 + v2 + v3): alguns instaladores de tablet só aceitam com a v1
+            enableV1Signing true
+            enableV2Signing true
+            enableV3Signing true
         }
     }
     buildTypes {
