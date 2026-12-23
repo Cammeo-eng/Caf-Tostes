@@ -1,0 +1,9 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <style name="Caixa" parent="android:Theme.Material.Light.NoActionBar">
+        <item name="android:statusBarColor">#4A3022</item>
+        <item name="android:navigationBarColor">#4A3022</item>
+        <item name="android:windowBackground">@color/creme</item>
+    </style>
+    <color name="creme">#F5EFE5</color>
+</resources>

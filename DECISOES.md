@@ -295,3 +295,8 @@ Formato: data · assunto · decisão · quem decidiu.
 - Os gelados vêm de uma cópia de `bebidas.js` do repo `tostesgelados-` em `caixa/data/gelados.js`; se o cardápio dos gelados mudar, copiar o arquivo de novo.
 - Miniaturas em `caixa/img/` (lista em `caixa/data/fotos.js`); item sem miniatura usa a foto de `assets/fotos/` e, sem foto, um desenho.
 - Instalável (manifest + service worker, funciona sem internet). Pedidos, comandas e backup ficam no `localStorage` do tablet (chaves `tostes-pdv-*`), separados do carrinho do cardápio. Ao mudar arquivos do caixa, subir o `?v=` em `caixa/index.html` e a versão em `caixa/sw.js`.
+
+## 23/12 — App Android do caixa (`app-android/`)
+- O Fabrício quer o caixa como app de verdade no tablet, sem depender do Chrome. `app-android/` é um app Android (Java, WebView) que leva a pasta `caixa/` e `data/{menu,config}.js` dentro do APK (funciona sem internet). Com internet, o app busca o cardápio e os gelados no site e guarda a cópia.
+- O APK sai pelo workflow `apk.yml` e fica em Releases (`caixa-app/caixa-tostes.apk`). A chave que assina o app fica só nos segredos do GitHub (`CAIXA_KEYSTORE_B64`, `CAIXA_KEY_PASS`), nunca no repositório.
+- O app não usa service worker (o `sw.js` responde 404 dentro do app); fontes, cópia para o WhatsApp e backup em arquivo são feitos pelo próprio app.

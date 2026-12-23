@@ -1,0 +1,62 @@
+name: App do caixa (APK)
+
+on:
+  push:
+    branches: [main, claude/caixa-app-android]
+    paths: ["caixa/**", "data/menu.js", "data/config.js", "app-android/**", ".github/workflows/apk.yml"]
+  workflow_dispatch:
+
+permissions:
+  contents: write
+
+concurrency:
+  group: apk
+  cancel-in-progress: true
+
+jobs:
+  apk:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+
+      - name: Conferir a chave do app
+        env:
+          B64: ${{ secrets.CAIXA_KEYSTORE_B64 }}
+          PASS: ${{ secrets.CAIXA_KEY_PASS }}
+        run: |
+          if [ -z "$B64" ] || [ -z "$PASS" ]; then
+            echo "::error::Faltam os segredos CAIXA_KEYSTORE_B64 e CAIXA_KEY_PASS (Settings › Secrets and variables › Actions)."
+            exit 1
+          fi
+          echo "$B64" | base64 -d > "$RUNNER_TEMP/caixa.keystore"
+          echo "CAIXA_KEYSTORE_FILE=$RUNNER_TEMP/caixa.keystore" >> "$GITHUB_ENV"
+
+      - name: Colocar o caixa e o cardápio dentro do app
+        run: |
+          mkdir -p app-android/app/src/main/assets/www/data
+          cp -r caixa app-android/app/src/main/assets/www/
+          cp data/menu.js data/config.js app-android/app/src/main/assets/www/data/
+
+      - uses: actions/setup-java@v4
+        with:
+          distribution: temurin
+          java-version: "17"
+
+      - uses: gradle/actions/setup-gradle@v4
+        with:
+          gradle-version: "8.9"
+
+      - name: Gerar o APK
+        working-directory: app-android
+        env:
+          CAIXA_KEY_PASS: ${{ secrets.CAIXA_KEY_PASS }}
+        run: gradle --no-daemon assembleRelease -PversionCode=${{ github.run_number }}
+
+      - name: Publicar em Releases
+        env:
+          GH_TOKEN: ${{ github.token }}
+        run: |
+          cp app-android/app/build/outputs/apk/release/app-release.apk caixa-tostes.apk
+          gh release view caixa-app >/dev/null 2>&1 || gh release create caixa-app --target "$GITHUB_SHA" --title "Caixa Tostes (app do tablet)" --notes "App do caixa para o tablet."
+          gh release upload caixa-app caixa-tostes.apk --clobber
+          gh release edit caixa-app --notes "Versão 1.0.${{ github.run_number }} ($(date -u +%d/%m/%Y)). Baixe o caixa-tostes.apk no tablet e instale por cima da versão anterior; os pedidos continuam guardados."
