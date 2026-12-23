@@ -23,7 +23,7 @@ jobs:
       - name: Montar a pasta do site
         run: |
           mkdir _site
-          cp -r index.html css js data assets _site/
+          cp -r index.html css js data assets caixa _site/
           touch _site/.nojekyll
       - uses: actions/upload-pages-artifact@v3
         with:
