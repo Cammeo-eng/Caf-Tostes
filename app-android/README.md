@@ -17,3 +17,4 @@ O APK é assinado com uma chave guardada nos segredos do GitHub (Settings › Se
 - `CAIXA_KEY_PASS`: a senha
 
 Guarde uma cópia do arquivo da chave. O Android só instala uma atualização por cima se ela vier assinada com a mesma chave; sem ela, seria preciso desinstalar o app (e perder os pedidos guardados) para instalar de novo.
+
