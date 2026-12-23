@@ -288,3 +288,10 @@ Formato: data · assunto · decisão · quem decidiu.
 
 ## 22/12 — Croissant de creme de avelã e morangos volta
 - `itensPausados` ficou vazio. Seguem fora só as categorias pausadas (Waffle Mineiro, Waffle Americano, Gelados) e os Smoothies (temporada).
+
+## 23/12 — Caixa (PDV) em `caixa/`
+- O caixa da cafeteria (app para o tablet do balcão) mora em `caixa/` e é publicado junto com o site (`pages.yml` copia a pasta). Endereço: `/Caf-Tostes/caixa/`. Tem `noindex` e não tem link no cardápio.
+- Lê `../data/config.js` e `../data/menu.js`, os mesmos arquivos do cardápio: preço, item novo, pausa, Natal e combos do dia mudam no caixa sozinhos. Os combos usam o mesmo sorteio de `js/promo.js` (conferido com `previaCombos`).
+- Os gelados vêm de uma cópia de `bebidas.js` do repo `tostesgelados-` em `caixa/data/gelados.js`; se o cardápio dos gelados mudar, copiar o arquivo de novo.
+- Miniaturas em `caixa/img/` (lista em `caixa/data/fotos.js`); item sem miniatura usa a foto de `assets/fotos/` e, sem foto, um desenho.
+- Instalável (manifest + service worker, funciona sem internet). Pedidos, comandas e backup ficam no `localStorage` do tablet (chaves `tostes-pdv-*`), separados do carrinho do cardápio. Ao mudar arquivos do caixa, subir o `?v=` em `caixa/index.html` e a versão em `caixa/sw.js`.
