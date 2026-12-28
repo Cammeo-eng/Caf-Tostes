@@ -71,6 +71,8 @@ const CONFIG = {
     // frango voltou em 19/12
     // croissant de creme de avelã e morangos voltou em 22/12
     // frango voltou em 22/12
+    // avelã e morangos pausados em 28/12
+    "croissants-creme-de-avela-e-morangos", "toast-morango-avela", "waffle-mineiro-morangos-e-avela", "waffle-americano-avela-e-morangos"
   ],
 
   // Sticker usado no lugar da foto quando o item ainda não tem foto
