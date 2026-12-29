@@ -298,3 +298,6 @@ Formato: data · assunto · decisão · quem decidiu.
 
 ## 28/12 — Opções com avelã e morangos pausadas
 - `itensPausados`: croissant de creme de avelã e morangos, toast morango e avelã, waffle mineiro de morangos e avelã e waffle americano de avelã e morangos (os dois waffles já estavam fora pela categoria; ficam pausados mesmo quando ela voltar). Para voltar, tirar os ids e subir o `?v=`.
+
+## 29/12 — Opções com avelã e morangos voltam
+- `itensPausados` ficou vazio de novo. Croissant e toast voltam ao cardápio; os waffles seguem fora pela pausa das categorias (Waffle Mineiro e Waffle Americano).
